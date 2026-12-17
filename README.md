@@ -92,3 +92,7 @@ My [DAQ terminal](https://github.com/inayaah/stm32-low-power-daq) combines sever
 
 - ALIENTEK (正点原子) STM32F103 FreeRTOS development tutorial and examples: <http://www.openedv.com>
 - FreeRTOS documentation: <https://www.freertos.org>
+
+## License
+
+These notes are licensed under [CC BY 4.0](LICENSE). You may share and adapt them with attribution. The ALIENTEK tutorial material they refer to is not covered by this licence.
