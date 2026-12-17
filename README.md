@@ -1,5 +1,7 @@
 # FreeRTOS Learning Notes (STM32F103)
 
+*© 2026 Pinky Jannatul Ferdous. All rights reserved. Shared for reading only.*
+
 These are my study notes from the **Embedded Real-Time Systems** course at Nanchang University. In the course I worked through 19 FreeRTOS experiments on an STM32F103 development board. For each experiment, the notes say what it teaches, which FreeRTOS APIs it uses, and the main point to remember.
 
 > **About the code:** the experiments are the tutorial examples for the ALIENTEK (正点原子) STM32F103 board, from *ATOM@ALIENTEK*. Their code is copyrighted and licensed for learning only, so **it is not included here**. This repository holds only my own notes.
@@ -95,4 +97,6 @@ My [DAQ terminal](https://github.com/inayaah/stm32-low-power-daq) combines sever
 
 ## License
 
-These notes are licensed under [CC BY 4.0](LICENSE). You may share and adapt them with attribution. The ALIENTEK tutorial material they refer to is not covered by this licence.
+© 2026 Pinky Jannatul Ferdous. **All rights reserved.** These notes are shared for reading only and may not be copied, republished, modified or submitted as someone else's work without my written permission. See [LICENSE](LICENSE).
+
+A read-only PDF copy is available here: [docs/freertos-learning-notes.pdf](docs/freertos-learning-notes.pdf).
